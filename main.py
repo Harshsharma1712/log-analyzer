@@ -3,6 +3,7 @@
 import json
 from app.config import LOG_PATH, OUTPUT_JSON
 from app.analyzer import analyze_file
+from app.lib.gemini_service import analyze_metrics
 
 def main():
     metrics = analyze_file(LOG_PATH)
@@ -12,6 +13,10 @@ def main():
 
     print("--- Final Metrics ---")
     print(json.dumps(metrics, indent=2))
+
+    ai_summary = analyze_metrics(metrics)
+
+    print(ai_summary)
 
 if __name__ == "__main__":
     main()
