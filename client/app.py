@@ -40,7 +40,7 @@ if uploaded_file:
                     "count": [metrics["infoCount"], metrics["warnCount"], metrics["errorCount"]]
                 })
                 pie = px.pie(log_df, names="type", values="count", title="Log Breakdown")
-                st.plotly_chart(pie, width=True)
+                st.plotly_chart(pie, width='stretch')
 
                 # Bar Chart - Endpoint Hits
                 endpoint_df = pd.DataFrame({
@@ -48,7 +48,7 @@ if uploaded_file:
                     "hits": list(metrics["endpointHits"].values())
                 })
                 bar = px.bar(endpoint_df, x="endpoint", y="hits", title="Endpoint Hit Count", text="hits")
-                st.plotly_chart(bar, width=True)
+                st.plotly_chart(bar, width='stretch')
 
                 # Line chart - Hourly traffic
                 hourly_df = pd.DataFrame({
@@ -56,7 +56,7 @@ if uploaded_file:
                     "count": list(metrics["hourlyTraffic"].values())
                 })
                 line = px.line(hourly_df, x="hour", y="count", markers=True, title="Hourly Traffic Trend")
-                st.plotly_chart(line, width=True)
+                st.plotly_chart(line, width='stretch')
 
                 st.divider()
 

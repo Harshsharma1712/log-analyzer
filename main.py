@@ -6,7 +6,7 @@ from app.analyzer import analyze_file
 from app.lib.gemini_service import analyze_metrics
 
 def main():
-    metrics = analyze_file(LOG_PATH)
+    metrics = analyze_file("./data/long_log_1500.txt")
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as out:
         json.dump(metrics, out, indent=2)

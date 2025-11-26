@@ -1,37 +1,20 @@
 {
-  "totalLogs": 1500,
-  "infoCount": 504,
-  "warnCount": 504,
-  "errorCount": 492,
-  "totalResponseTime": 756917,
-  "responseCount": 1230,
+  "totalLogs": 1505,
+  "infoCount": 490,
+  "warnCount": 492,
+  "errorCount": 523,
+  "totalResponseTime": 1177784,
+  "responseCount": 1505,
   "endpointHits": {
-    "/api/stats": 227,
-    "/api/products": 267,
-    "/api/orders": 250,
-    "/api/users": 262,
-    "/api/login": 224
+    "/api/login": 269,
+    "/api/stats": 305,
+    "/api/products": 309,
+    "/api/orders": 302,
+    "/api/users": 320
   },
   "hourlyTraffic": {
-    "0": 70,
-    "1": 78,
-    "2": 76,
-    "3": 77,
-    "4": 77,
-    "5": 84,
-    "6": 78,
-    "7": 87,
-    "8": 73,
-    "9": 85,
-    "10": 91,
-    "11": 79,
-    "12": 84,
-    "13": 78,
-    "14": 82,
-    "15": 81,
-    "16": 83,
-    "17": 82,
-    "18": 55
+    "10": 893,
+    "11": 612
   },
-  "averageResponseTime": 615.379674796748
+  "averageResponseTime": 782.58073089701
 }
